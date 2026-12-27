@@ -1,0 +1,544 @@
+{
+  "confirmed": {
+    "2027": {
+      "checkedOn": "2026-12-27",
+      "countries": [
+        "AD",
+        "AT",
+        "BE",
+        "BG",
+        "BY",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IS",
+        "IT",
+        "LI",
+        "LT",
+        "LU",
+        "LV",
+        "MC",
+        "MD",
+        "ME",
+        "MK",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "RS",
+        "SE",
+        "SI",
+        "SK",
+        "SM",
+        "TR"
+      ]
+    }
+  },
+  "reasons": {
+    "AG": "incomplete",
+    "AI": "unconfirmed",
+    "AL": "islamic",
+    "AM": "unconfirmed",
+    "AO": "incomplete",
+    "AR": "unconfirmed",
+    "AU": "unconfirmed",
+    "AW": "unconfirmed",
+    "AX": "unconfirmed",
+    "BA": "islamic",
+    "BB": "incomplete",
+    "BD": "incomplete",
+    "BF": "islamic",
+    "BH": "islamic",
+    "BI": "islamic",
+    "BJ": "islamic",
+    "BL": "unconfirmed",
+    "BM": "unconfirmed",
+    "BO": "incomplete",
+    "BQ": "unconfirmed",
+    "BR": "unconfirmed",
+    "BS": "incomplete",
+    "BW": "incomplete",
+    "BZ": "unconfirmed",
+    "CA": "unconfirmed",
+    "CC": "incomplete",
+    "CD": "unconfirmed",
+    "CF": "islamic",
+    "CG": "unconfirmed",
+    "CH": "unconfirmed",
+    "CI": "islamic",
+    "CK": "incomplete",
+    "CL": "unconfirmed",
+    "CM": "islamic",
+    "CN": "incomplete",
+    "CO": "unconfirmed",
+    "CR": "unconfirmed",
+    "CU": "unconfirmed",
+    "CV": "incomplete",
+    "CW": "unconfirmed",
+    "CX": "islamic",
+    "DJ": "islamic",
+    "DM": "unconfirmed",
+    "DO": "unconfirmed",
+    "DZ": "islamic",
+    "EC": "incomplete",
+    "EG": "islamic",
+    "ER": "islamic",
+    "ET": "islamic",
+    "FK": "incomplete",
+    "FM": "incomplete",
+    "FO": "unconfirmed",
+    "GA": "islamic",
+    "GD": "unconfirmed",
+    "GE": "unconfirmed",
+    "GF": "unconfirmed",
+    "GG": "unconfirmed",
+    "GH": "islamic",
+    "GI": "incomplete",
+    "GL": "unconfirmed",
+    "GM": "incomplete",
+    "GN": "islamic",
+    "GP": "incomplete",
+    "GQ": "incomplete",
+    "GT": "unconfirmed",
+    "GW": "islamic",
+    "GY": "unconfirmed",
+    "HK": "unconfirmed",
+    "HN": "unconfirmed",
+    "HT": "unconfirmed",
+    "ID": "unconfirmed",
+    "IM": "unconfirmed",
+    "IQ": "islamic",
+    "JE": "incomplete",
+    "JM": "unconfirmed",
+    "JP": "incomplete",
+    "KE": "islamic",
+    "KH": "incomplete",
+    "KI": "incomplete",
+    "KM": "islamic",
+    "KN": "incomplete",
+    "KR": "unconfirmed",
+    "KY": "unconfirmed",
+    "KZ": "incomplete",
+    "LC": "incomplete",
+    "LR": "unconfirmed",
+    "LS": "unconfirmed",
+    "LY": "islamic",
+    "MA": "unconfirmed",
+    "MF": "unconfirmed",
+    "MG": "incomplete",
+    "MH": "incomplete",
+    "ML": "incomplete",
+    "MN": "unconfirmed",
+    "MP": "incomplete",
+    "MQ": "unconfirmed",
+    "MR": "islamic",
+    "MS": "unconfirmed",
+    "MW": "unconfirmed",
+    "MX": "unconfirmed",
+    "MZ": "unconfirmed",
+    "NA": "incomplete",
+    "NC": "incomplete",
+    "NE": "islamic",
+    "NF": "incomplete",
+    "NG": "incomplete",
+    "NI": "unconfirmed",
+    "NR": "incomplete",
+    "NU": "incomplete",
+    "NZ": "unconfirmed",
+    "PA": "unconfirmed",
+    "PE": "unconfirmed",
+    "PF": "unconfirmed",
+    "PG": "incomplete",
+    "PH": "islamic",
+    "PM": "unconfirmed",
+    "PN": "incomplete",
+    "PR": "incomplete",
+    "PW": "incomplete",
+    "PY": "unconfirmed",
+    "RU": "incomplete",
+    "RW": "islamic",
+    "SB": "incomplete",
+    "SC": "unconfirmed",
+    "SD": "islamic",
+    "SG": "unconfirmed",
+    "SH": "unconfirmed",
+    "SJ": "unconfirmed",
+    "SL": "incomplete",
+    "SN": "islamic",
+    "SO": "islamic",
+    "SR": "islamic",
+    "SS": "unconfirmed",
+    "ST": "incomplete",
+    "SV": "unconfirmed",
+    "SX": "unconfirmed",
+    "SY": "islamic",
+    "SZ": "incomplete",
+    "TC": "incomplete",
+    "TD": "islamic",
+    "TG": "unconfirmed",
+    "TK": "unconfirmed",
+    "TN": "islamic",
+    "TO": "incomplete",
+    "TT": "islamic",
+    "TV": "incomplete",
+    "TZ": "unconfirmed",
+    "UA": "law",
+    "UG": "islamic",
+    "US": "incomplete",
+    "UY": "unconfirmed",
+    "VA": "incomplete",
+    "VC": "incomplete",
+    "VE": "incomplete",
+    "VG": "incomplete",
+    "VI": "incomplete",
+    "VN": "incomplete",
+    "VU": "incomplete",
+    "WF": "unconfirmed",
+    "WS": "incomplete",
+    "YE": "islamic",
+    "ZA": "unconfirmed",
+    "ZM": "unconfirmed",
+    "ZW": "unconfirmed"
+  },
+  "weekends": {
+    "BH": [
+      5,
+      6
+    ],
+    "DZ": [
+      5,
+      6
+    ],
+    "EG": [
+      5,
+      6
+    ],
+    "IQ": [
+      5,
+      6
+    ],
+    "LY": [
+      5,
+      6
+    ],
+    "SD": [
+      5,
+      6
+    ],
+    "SY": [
+      5,
+      6
+    ],
+    "YE": [
+      5,
+      6
+    ]
+  },
+  "moved": {
+    "BY": {
+      "2027": {
+        "rest": [
+          "05-10"
+        ],
+        "work": [
+          "05-08"
+        ],
+        "source": "https://etalonline.by/novosti/korotko-o-vazhnom/perenos-rabochikh-dney-2027/"
+      }
+    }
+  },
+  "fixes": [
+    {
+      "country": "BG",
+      "year": 2027,
+      "action": "add",
+      "date": "05-04",
+      "name": "Labour Day (substitute day)",
+      "source": "https://kik-info.com/novini/novini-i-akcenti/Kalendar-2027-rabotni-dni-pochivni-dni-i-ofitsialni.209029.php"
+    },
+    {
+      "country": "BG",
+      "year": 2027,
+      "action": "add",
+      "date": "12-28",
+      "name": "Christmas (substitute day)",
+      "source": "https://kik-info.com/novini/novini-i-akcenti/Kalendar-2027-rabotni-dni-pochivni-dni-i-ofitsialni.209029.php"
+    },
+    {
+      "country": "RS",
+      "year": 2027,
+      "action": "add",
+      "date": "05-04",
+      "name": "Labour Day (substitute day)",
+      "source": "https://www.paragraf.rs/neradni-dani-2027.html"
+    },
+    {
+      "country": "ME",
+      "year": 2027,
+      "action": "add",
+      "date": "05-03",
+      "name": "Labour Day (substitute day)",
+      "source": "https://www.paragraf.me/propisi-crnegore/zakon-o-drzavnim-i-drugim-praznicima.html"
+    },
+    {
+      "country": "MC",
+      "year": 2027,
+      "action": "add",
+      "date": "08-16",
+      "name": "Assumption (substitute day)",
+      "source": "https://montecarlowork.com/jours-feries-monaco"
+    },
+    {
+      "country": "MK",
+      "year": 2027,
+      "action": "add",
+      "date": "03-09",
+      "name": "Eid al-Fitr",
+      "source": "https://www.officeholidays.com/countries/macedonia/2027"
+    },
+    {
+      "country": "MK",
+      "year": 2027,
+      "action": "remove",
+      "date": "04-30",
+      "source": "Python holidays 0.111 and date-holidays 4.0.1"
+    },
+    {
+      "country": "SM",
+      "year": 2027,
+      "action": "add",
+      "date": "04-01",
+      "name": "Investiture of the Captains Regent",
+      "source": "https://www.officeholidays.com/countries/san-marino/2027"
+    },
+    {
+      "country": "SM",
+      "year": 2027,
+      "action": "add",
+      "date": "10-01",
+      "name": "Investiture of the Captains Regent",
+      "source": "https://www.officeholidays.com/countries/san-marino/2027"
+    },
+    {
+      "country": "SM",
+      "year": 2027,
+      "action": "remove",
+      "date": "12-24",
+      "source": "Python holidays 0.111 and date-holidays 4.0.1"
+    },
+    {
+      "country": "SM",
+      "year": 2027,
+      "action": "remove",
+      "date": "12-31",
+      "source": "Python holidays 0.111 and date-holidays 4.0.1"
+    },
+    {
+      "country": "CY",
+      "year": 2027,
+      "action": "remove",
+      "date": "12-24",
+      "source": "https://www.officeholidays.com/countries/cyprus/2027"
+    },
+    {
+      "country": "IS",
+      "year": 2027,
+      "action": "remove",
+      "date": "12-24",
+      "source": "https://www.officeholidays.com/countries/iceland/2027"
+    },
+    {
+      "country": "IS",
+      "year": 2027,
+      "action": "remove",
+      "date": "12-31",
+      "source": "https://www.officeholidays.com/countries/iceland/2027"
+    },
+    {
+      "country": "SM",
+      "year": 2028,
+      "action": "add",
+      "date": "04-01",
+      "name": "Investiture of the Captains Regent",
+      "source": "https://www.officeholidays.com/countries/san-marino/2027"
+    },
+    {
+      "country": "SM",
+      "year": 2028,
+      "action": "add",
+      "date": "10-01",
+      "name": "Investiture of the Captains Regent",
+      "source": "https://www.officeholidays.com/countries/san-marino/2027"
+    },
+    {
+      "country": "SM",
+      "year": 2028,
+      "action": "remove",
+      "date": "12-24",
+      "source": "Python holidays 0.111 and date-holidays 4.0.1"
+    },
+    {
+      "country": "SM",
+      "year": 2028,
+      "action": "remove",
+      "date": "12-31",
+      "source": "Python holidays 0.111 and date-holidays 4.0.1"
+    },
+    {
+      "country": "CY",
+      "year": 2028,
+      "action": "remove",
+      "date": "12-24",
+      "source": "https://www.officeholidays.com/countries/cyprus/2027"
+    },
+    {
+      "country": "IS",
+      "year": 2028,
+      "action": "remove",
+      "date": "12-24",
+      "source": "https://www.officeholidays.com/countries/iceland/2027"
+    },
+    {
+      "country": "IS",
+      "year": 2028,
+      "action": "remove",
+      "date": "12-31",
+      "source": "https://www.officeholidays.com/countries/iceland/2027"
+    },
+    {
+      "country": "MD",
+      "year": 2027,
+      "action": "add",
+      "date": "01-08",
+      "name": "Christmas Day (Orthodox)",
+      "source": "https://www.officeholidays.com/countries/moldova/2027"
+    },
+    {
+      "country": "MD",
+      "year": 2027,
+      "action": "add",
+      "date": "05-03",
+      "name": "Easter Monday",
+      "source": "https://www.officeholidays.com/countries/moldova/2027"
+    },
+    {
+      "country": "MD",
+      "year": 2027,
+      "action": "add",
+      "date": "05-10",
+      "name": "Memorial Day",
+      "source": "https://www.officeholidays.com/countries/moldova/2027"
+    },
+    {
+      "country": "MD",
+      "year": 2027,
+      "action": "add",
+      "date": "06-01",
+      "name": "International Children's Day",
+      "source": "https://www.officeholidays.com/countries/moldova/2027"
+    },
+    {
+      "country": "MD",
+      "year": 2027,
+      "action": "remove",
+      "date": "02-23",
+      "source": "https://www.officeholidays.com/countries/moldova/2027"
+    },
+    {
+      "country": "MD",
+      "year": 2027,
+      "action": "remove",
+      "date": "05-22",
+      "source": "https://www.officeholidays.com/countries/moldova/2027"
+    },
+    {
+      "country": "MD",
+      "year": 2027,
+      "action": "remove",
+      "date": "09-03",
+      "source": "https://www.officeholidays.com/countries/moldova/2027"
+    },
+    {
+      "country": "MD",
+      "year": 2027,
+      "action": "remove",
+      "date": "10-14",
+      "source": "https://www.officeholidays.com/countries/moldova/2027"
+    },
+    {
+      "country": "MD",
+      "year": 2027,
+      "action": "remove",
+      "date": "11-21",
+      "source": "https://www.officeholidays.com/countries/moldova/2027"
+    },
+    {
+      "country": "MD",
+      "year": 2027,
+      "action": "remove",
+      "date": "08-30",
+      "source": "https://www.officeholidays.com/countries/moldova/2027"
+    },
+    {
+      "country": "TR",
+      "year": 2027,
+      "action": "add",
+      "date": "03-09",
+      "name": "Eid al-Fitr",
+      "source": "https://www.milligazete.com.tr/ramazan-bayrami-tatili-2027-kac-gun-8-mart-yarim-gun-mu-12-mart-tatil-mi-9-gune-cikar-mi"
+    },
+    {
+      "country": "TR",
+      "year": 2027,
+      "action": "add",
+      "date": "03-10",
+      "name": "Eid al-Fitr",
+      "source": "https://www.milligazete.com.tr/ramazan-bayrami-tatili-2027-kac-gun-8-mart-yarim-gun-mu-12-mart-tatil-mi-9-gune-cikar-mi"
+    },
+    {
+      "country": "TR",
+      "year": 2027,
+      "action": "add",
+      "date": "03-11",
+      "name": "Eid al-Fitr",
+      "source": "https://www.milligazete.com.tr/ramazan-bayrami-tatili-2027-kac-gun-8-mart-yarim-gun-mu-12-mart-tatil-mi-9-gune-cikar-mi"
+    },
+    {
+      "country": "TR",
+      "year": 2027,
+      "action": "remove",
+      "date": "03-12",
+      "source": "https://www.milligazete.com.tr/ramazan-bayrami-tatili-2027-kac-gun-8-mart-yarim-gun-mu-12-mart-tatil-mi-9-gune-cikar-mi"
+    },
+    {
+      "country": "GB",
+      "year": 2027,
+      "action": "move",
+      "date": "01-02",
+      "to": "01-04",
+      "region": "SCT",
+      "source": "https://www.gov.uk/bank-holidays.json"
+    },
+    {
+      "country": "PT",
+      "year": 2027,
+      "action": "move",
+      "date": "06-01",
+      "to": "05-17",
+      "region": "20",
+      "source": "Python holidays 0.111"
+    }
+  ]
+}
