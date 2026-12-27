@@ -2,6 +2,8 @@
 
 Find the best days to take off around public holidays.
 
+**[Open Bridge Days](https://monikagacsi.github.io/bridge-days/)**
+
 Choose your country and how many PTO days you have. Bridge Days shows which days to take off so that public holidays and weekends join up into longer breaks. In Hungary in 2027, for example, 20 PTO days become 46 days off.
 
 ![The year 2027 standing on a brick bridge, with the country, year and PTO controls above it](docs/screenshots/year.png)
@@ -79,7 +81,7 @@ Governments can still change holidays, so check with your employer before you bo
 | [Vitest](https://vitest.dev) | Tests for the dates and suggestions |
 | [Playwright](https://playwright.dev) and [axe](https://github.com/dequelabs/axe-core) | Browser and accessibility tests |
 
-There is no database, account, tracking or cookies. Everything is calculated in the browser.
+The site is hosted on GitHub Pages. There is no database, account, tracking or cookies. Everything is calculated in the browser.
 
 ## Run it on your computer
 
@@ -134,4 +136,4 @@ The site switches to the next year on 1 November. Each autumn, once governments 
 1. Check the next year's dates, then add the confirmed countries, corrections and sources to `data/source/corrections.json`.
 2. Add another year to `YEARS` in `scripts/build-holidays.mjs`.
 3. Run `npm run data`, update the tests that name specific years, and run `npm run check`.
-4. Publish the new version.
+4. Push to `main`. GitHub tests, builds and publishes the site automatically.

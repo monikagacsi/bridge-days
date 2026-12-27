@@ -4,7 +4,7 @@ export function Flag({ code }: { code: string }) {
     // eslint-disable-next-line @next/next/no-img-element
     <img
       className="flag"
-      src={`/flags/${code.toLowerCase()}.svg`}
+      src={`${process.env.NEXT_PUBLIC_BASE_PATH}/flags/${code.toLowerCase()}.svg`}
       alt=""
       width={24}
       height={18}
